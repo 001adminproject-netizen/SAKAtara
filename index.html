@@ -1,0 +1,96 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SAKAtara Coffee — Singkawang</title>
+<meta name="description" content="Menu dan lokasi SAKAtara Coffee di Singkawang."><link rel="icon" href="img/1.png">
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wdth,wght@75..125,400..800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--marun:#520014;--kayu:#3c0a06;--krem:#e9e1cd;--latte:#d9c4a5;--st:env(safe-area-inset-top,0px);box-sizing:border-box;padding-top:var(--st);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + var(--st))}
+*{box-sizing:border-box;margin:0}body{background:#f6f1e6;color:var(--kayu);font:16px/1.55 'DM Sans',sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:var(--st);background:var(--marun);z-index:10}
+h1,h2,h3,nav,button,.btn,.row{font-family:Inconsolata,monospace}
+a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid #c8873a;outline-offset:2px}
+nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:9;background:rgba(82,0,20,.93);backdrop-filter:blur(10px);color:var(--latte);display:flex;justify-content:space-around;padding:14px;border-radius:40px;font-size:18px;font-weight:700}
+header{background:var(--marun);color:var(--latte);display:grid;gap:28px;padding:36px max(20px,calc(50% - 580px)) 44px;border-radius:0 0 32px 32px;text-align:center}
+.logo{width:104px;height:104px;display:block;margin:0 auto 14px}
+h1{font-size:clamp(60px,17vw,128px);line-height:.95;letter-spacing:-.04em}
+header p{margin:14px auto 0;max-width:36ch;font-size:18px}
+.btn{display:inline-block;margin:22px 4px 0;padding:11px 22px;border:2px solid var(--latte);border-radius:40px;font-weight:700}
+.btn.solid{background:var(--latte);color:var(--marun)}
+.galeri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:center}
+.galeri figure{background:var(--kayu);border-radius:999px;padding:6px;aspect-ratio:3/4;display:flex;align-items:center;overflow:hidden}
+.galeri figure:nth-child(2){transform:translateY(-12px)}.galeri img{width:100%}
+section{padding:52px max(16px,calc(50% - 580px))}
+h2{font-size:clamp(36px,6vw,64px);line-height:1.05;margin-bottom:16px}
+.tools{position:sticky;top:var(--st);z-index:8;background:#f6f1e6;padding:12px max(16px,calc(50% - 580px));box-shadow:0 1px 0 #d9c4a5}
+.baris{display:flex;gap:8px;overflow-x:auto;padding:3px}
+button,input{font-size:16px;padding:9px 18px;border-radius:40px;border:1.5px solid var(--latte);background:none;color:inherit;cursor:pointer;white-space:nowrap}
+button[aria-pressed=true]{background:var(--marun);border-color:var(--marun);color:var(--krem)}
+input{flex:1;min-width:120px;font-family:'DM Sans';cursor:text;background:#fff}
+.chip{font-size:15px;padding:5px 14px;margin-top:6px}
+.food{background:#270503;color:var(--latte)}
+h3{font-size:30px;margin:36px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;align-items:stretch}
+.card{background:var(--krem);color:var(--kayu);border-radius:22px;overflow:hidden;padding:10px 12px 14px}
+.food .card{background:var(--kayu);color:var(--latte)}
+.card img{width:100%;aspect-ratio:1;object-fit:contain;display:block;cursor:zoom-in;transition:transform .25s}
+.card:hover img{transform:scale(1.06)}
+.row{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding-top:8px;font-size:17px;font-weight:800;line-height:1.15}
+.row b{white-space:nowrap}
+.item p{font-size:13px;margin-top:4px;opacity:.8}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px 24px;margin-top:14px}
+.list .item{border-bottom:1px dashed;padding-bottom:8px}
+dialog{border:0;border-radius:24px;padding:16px;width:min(520px,92vw,80vh);background:var(--krem);color:var(--kayu);margin:auto}
+dialog.gelap{background:var(--kayu);color:var(--latte)}dialog::backdrop{background:rgba(0,0,0,.7)}dialog img{width:100%;max-height:65vh;object-fit:contain}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+address{font-style:normal;font-size:20px}
+footer{background:var(--marun);color:var(--latte);text-align:center;padding:30px 18px 100px}
+footer a{display:inline-block;margin-top:10px;font-weight:600;text-decoration:underline}
+@media(min-width:720px){.grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+nav{position:static;justify-content:flex-end;gap:32px;border-radius:0;background:var(--marun);padding:18px max(20px,calc(50% - 580px))}footer{padding-bottom:30px}}
+@media(orientation:landscape) and (min-width:720px){header{grid-template-columns:1fr 1.1fr;align-items:center;text-align:left;padding-bottom:64px}
+.logo{margin-left:0}header p{margin-left:0}h1{font-size:clamp(64px,9vw,128px)}.btn{margin:22px 8px 0 0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<nav><a href="#menu">Menu</a><a href="#tentang">Tentang</a><a href="#lokasi">Lokasi</a></nav>
+<header><div><img class="logo" src="img/1.png" alt="Logo kapibara SAKAtara"><h1>SAKAtara</h1><p>Coffee &amp; kitchen di Singkawang. Sarapan, ngopi, dan makan bersama.</p>
+<a class="btn solid" href="#menu">Lihat menu</a><a class="btn" href="#lokasi">Cara ke sini</a></div>
+<div class="galeri"></div></header>
+<main id="menu"></main>
+<section id="tentang"><h2>Dari kopi sampai bubur</h2><p style="max-width:62ch">Di SAKAtara, Anda bisa sarapan bubur khas Singkawang, ngopi Mont Blanc atau cloud foam di siang hari, lalu makan iga dan nasi goreng Saka bersama teman dan keluarga.</p></section>
+<section id="lokasi" class="food"><h2>Mampir ke SAKAtara</h2><div class="info">
+<div><address>Jl. Nusantara No. 29, Condong,<br>Singkawang Tengah, Kota Singkawang,<br>Kalimantan Barat 79111</address>
+<a class="btn solid" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SAKATARA+coffee+Jl.+Nusantara+No.29+Singkawang&query_place_id=ChIJM1s7cQBz4zERDcBdSoU5tEk">Buka di Google Maps</a></div>
+<div><p>Info jam buka, promo, dan acara terbaru ada di Instagram kami.</p><a class="btn" target="_blank" rel="noopener" href="https://www.instagram.com/saka.taracoffee">@saka.taracoffee</a></div></div></section>
+<footer>SAKAtara Coffee, Singkawang<br><a href="https://wa.me/6281545426466" target="_blank" rel="noopener">Powered by 081545426466</a></footer>
+<dialog></dialog>
+<script>
+const M=[["m", "Espresso based", [["Espresso", "18", "", ""], ["Long Black", "23", "", "Hot / ice"], ["Americano", "23", "", "Hot / ice"], ["Café Latte", "25", "", ""], ["Cappuccino", "25", "", ""], ["Con Hielo", "25", "", ""], ["Spanish Latte", "27", "", ""], ["Dirty Latte", "30", "", ""], ["Mont Blanc", "35", "mont", ""]]], ["m", "Signature", [["Pistara", "28", "", ""], ["Sunberry", "28", "", ""], ["Pecanova", "28", "", ""], ["Arenara", "28", "", ""]]], ["m", "Americano", [["Orange Americano", "27", "orange", ""], ["Berry Peach Americano", "30", "berry", ""], ["Peach Americano", "27", "peach", ""]]], ["m", "Cloud foam", [["Butterscotch Sea Salt", "33", "butter", ""], ["Cinnamon Cloud", "33", "cinna", ""], ["Baby Chocolate", "33", "baby", ""]]], ["m", "Matcha", [["Matcha Strawberry Ice Cream", "35", "msi", ""], ["Matcha Float", "32", "float", ""], ["Matcha Latte Oatmilk", "32", "oat", ""]]], ["m", "Non coffee", [["Strawberry Ice Cream", "30", "sic", ""], ["Choco Pistachio", "30", "choco", ""], ["Matcha Latte (hot)", "30", "", ""], ["Chocolate Latte (hot)", "30", "", ""]]], ["m", "Tea series", [["Lychee Tea", "25", "lychee", ""], ["Peach Tea", "23", "ptea", ""], ["Lemon Tea", "23", "ltea", ""]]], ["f", "Iga & cumi", [["Sup Iga", "55", "sup", "Sup iga dengan kentang dan wortel"], ["Iga Bakar", "55", "bakar", "Iga bakar + kuah sup iga"], ["Iga Asam Pedas", "55", "asam", ""], ["Cumi Bunting Single", "33", "bunting", "Nasi + cumi rendang isi ayam"], ["Cumi Bunting Double", "55", "bunting", "Nasi + cumi rendang isi ayam"], ["Cumi Goreng Tepung", "35", "cumi", "Dengan saus sambal dan mayo"]]], ["f", "Nasi goreng", [["Nasi Goreng Saka", "40", "ngsaka", "Komplit dengan sate dan ayam potong"], ["Nasi Goreng Seafood", "35", "ngsea", "Udang, cumi, dan telur ceplok"], ["Nasi Goreng Ayam", "35", "ngayam", "Dengan ayam potong"], ["Nasi Goreng Kampung", "28", "ngkam", "Topping ikan teri"]]], ["f", "Kwetiaw & mie", [["Kwetiaw Goreng Seafood", "35", "kwsea", "Cumi dan udang"], ["Kwetiaw Goreng Saka", "40", "kwsaka", "Daging dan seafood"], ["Mie Kuning Seafood", "35", "miesea", "Cumi dan udang"], ["Mie Kuning Goreng", "35", "mie", "Sayuran dan telur orak-arik"]]], ["f", "Paket nasi & telur", [["Nasi Ayam Bakar", "40", "abakar", "Dengan tumis kangkung"], ["Nasi Ayam Suwir", "27", "suwir", "Telur dadar, bayam goreng, lalapan"], ["Nasi Tongkol Suwir", "27", "tongkol", "Telur dadar, bayam goreng, lalapan"], ["Nasi Telur Saka", "20", "telur", "Telur setengah matang, bumbu kecap dan ebi"], ["Nasi Telur Dadar", "20", "dadar", "Telur kribo, tahu, tempe, sambal"]]], ["f", "Cemilan", [["Bakwan Gunting", "20", "", "Bakwan khas Sakatara"], ["French Fries Mix Chicken", "35", "fries", "Kentang goreng + chicken pop"], ["Seaweed Chicken Roll", "28", "roll", "Saus keju mayo dan taburan keju"], ["Tahu Saka", "20", "tahus", "Sambal kecap khas Saka"], ["Tahu Cabe Garam", "20", "tahuc", ""], ["Pempek Kapal Selam", "28", "pempek", "Dengan cuko khas"], ["Mix Platter", "35", "platter", "Kentang, nugget, sosis"], ["Tela Tela", "20", "tela", ""], ["Karipap", "22", "karipap", "Isi kentang bumbu kari"], ["Cireng", "22", "cireng", "Aci digoreng"], ["Risol Ayam Suwir Pedas", "30", "risol", ""], ["Risol Rogut Kentang", "30", "risol", ""], ["Risol Smoked Beef Mayo", "30", "risol", ""], ["Risol Bolognese", "35", "risol", ""]]], ["f", "Sarapan", [["Sate Ayam", "30", "sate", "5 tusuk, nasi, dan emping"], ["Bubur Ayam", "20", "bayam", "Khas Singkawang"], ["Bubur Daging", "20", "bdaging", "Khas Singkawang"], ["Bubur Goreng", "25", "bgoreng", "Topping ayam dan telur rebus"]]]],F={"mont": "img/2.webp", "orange": "img/3.webp", "berry": "img/4.webp", "peach": "img/5.webp", "butter": "img/6.webp", "cinna": "img/7.webp", "baby": "img/8.webp", "msi": "img/9.webp", "float": "img/10.webp", "oat": "img/11.webp", "sic": "img/12.webp", "choco": "img/13.webp", "lychee": "img/14.webp", "ptea": "img/15.webp", "ltea": "img/16.webp", "sup": "img/17.webp", "bakar": "img/18.webp", "asam": "img/19.webp", "bunting": "img/20.webp", "cumi": "img/21.webp", "ngsaka": "img/22.webp", "ngsea": "img/23.webp", "ngayam": "img/24.webp", "ngkam": "img/25.webp", "kwsea": "img/26.webp", "kwsaka": "img/27.webp", "miesea": "img/28.webp", "mie": "img/29.webp", "abakar": "img/30.webp", "suwir": "img/31.webp", "tongkol": "img/32.webp", "telur": "img/33.webp", "dadar": "img/34.webp", "fries": "img/35.webp", "roll": "img/36.webp", "tahus": "img/37.webp", "tahuc": "img/38.webp", "pempek": "img/39.webp", "platter": "img/40.webp", "tela": "img/41.webp", "karipap": "img/42.webp", "cireng": "img/43.webp", "risol": "img/44.webp", "sate": "img/45.webp", "bayam": "img/46.webp", "bdaging": "img/47.webp", "bgoreng": "img/48.webp"},main=document.getElementById('menu'),dlg=document.querySelector('dialog');
+let jenis='m',cari='';
+document.querySelector('.galeri').innerHTML=['bakar','mont','ngsaka'].map(k=>`<figure><img src="${F[k]}" alt=""></figure>`).join('');
+main.innerHTML='<div class="tools"><div class="baris"><button data-j="m">Minuman</button><button data-j="f">Makanan</button><input type="search" placeholder="Cari menu" aria-label="Cari menu"></div><div class="baris" id="kat"></div></div><section id="isi" style="padding-top:8px" aria-live="polite"></section>';
+const isi=document.getElementById('isi'),kat=document.getElementById('kat'),tools=main.querySelector('.tools'),row=(n,h)=>`<div class="row"><span>${n}</span><b>${h}K</b></div>`;
+function tampil(){
+  let out='',chip='',i=0;
+  for(const [j,nama,list] of M){
+    const l=list.filter(x=>cari?x[0].toLowerCase().includes(cari):j===jenis);
+    if(!l.length)continue;
+    const foto=l.filter(x=>x[2]),polos=l.filter(x=>!x[2]),id='k'+i++;
+    chip+=`<button class="chip" data-k="${id}">${nama}</button>`;
+    out+=`<h3 id="${id}" style="scroll-margin-top:calc(130px + var(--st))">${nama}</h3><div class="grid">${foto.map(([n,h,k,d])=>`<div class="item card"><img src="${F[k]}" alt="${n}" loading="lazy" tabindex="0">${row(n,h)}<p>${d}</p></div>`).join('')}</div><div class="list">${polos.map(([n,h,,d])=>`<div class="item">${row(n,h)}<p>${d}</p></div>`).join('')}</div>`;
+  }
+  isi.innerHTML=out||'<p style="margin-top:24px">Menu tidak ditemukan. Coba kata lain.</p>';
+  kat.innerHTML=chip;
+  main.querySelectorAll('[data-j]').forEach(b=>b.setAttribute('aria-pressed',!cari&&b.dataset.j===jenis));
+  isi.className=jenis==='f'&&!cari?'food':'';
+}
+const inp=main.querySelector('input');
+main.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{jenis=b.dataset.j;cari=inp.value='';tampil();tools.nextElementSibling.scrollIntoView()});
+kat.onclick=e=>{const k=e.target.dataset.k;if(k)document.getElementById(k).scrollIntoView()};
+function besar(e){if(e.target.tagName!=='IMG')return;const c=e.target.closest('.card');dlg.className=isi.className?'gelap':'';
+  dlg.innerHTML=c.innerHTML+'<form method="dialog" style="text-align:center;margin-top:12px"><button>Tutup</button></form>';dlg.showModal()}
+isi.onclick=besar;isi.onkeydown=e=>{if(e.key==='Enter')besar(e)};
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+inp.oninput=()=>{cari=inp.value.trim().toLowerCase();tampil()};
+tampil();
+</script></body></html>
